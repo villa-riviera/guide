@@ -19,4 +19,4 @@ for(const k in D)s.add(new Option(D[k].split("|")[0],k));
 function show(){const[h,r,a,p]=D[s.value].split(";"),[,R,A,N]=h.split("|"),L=x=>"<ul>"+x.split("|").map(t=>"<li>"+t.replace("{i}",IN).replace("{o}",OUT).replace("{q}",Q)+"</li>").join("")+"</ul>";
 m.lang=s.value;m.innerHTML="<h2>"+R+"</h2>"+L(r)+"<h2>"+A+"</h2>"+L(a)+"<h2>"+N+"</h2><ul>"+p.split("|").map((t,i)=>'<li><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(G[i])+'">'+t+"</a></li>").join("")+"</ul>"}
 const l=navigator.language.slice(0,2);s.value=D[l]?l:"en";s.onchange=show;show();
-</script>
+</script> 
